@@ -1,0 +1,6 @@
+{
+  "name": "Shawarma Taj",
+  "description": "Authentic flame-roasted Middle Eastern shawarma, Arabi meals, and bowls across 3 Columbus locations with 1-click online ordering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
